@@ -52,14 +52,7 @@ margin-inline: auto;
 
 main{
 margin-top: 40px;
-}
-
-.grid{
-display: grid;
-}
-
-.grid-flow-col{
-grid-auto-flow: column;
+gap: 80px;
 }
 
 .content-tag{
